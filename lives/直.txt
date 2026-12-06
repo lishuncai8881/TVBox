@@ -262,6 +262,58 @@ http://42.225.117.174:11199/tsfile/live/0002_1.m3u8
 松视2,http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/89.ts
 松視3,http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/90.ts
 香蕉,http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/117.ts
+XXL,http://194.147.100.152/jsy/p3.php?id=xS70sAvui8W7jOhujTeNwA&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+OX-AX,http://194.147.100.152/jsy/p3.php?id=fTRRazNimADZBTRRT8sl4Q&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+XY Max,http://194.147.100.152/jsy/p3.php?id=ygX5V1fVu4pFmm1QRp5WWw&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+XY Mix,http://194.147.100.152/jsy/p3.php?id=eT9OJvqKENrckgrtVS52Ug&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+Shalun,http://194.147.100.152/jsy/p3.php?id=4OGD306elvD_ddl1P8CXug&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+XY Plus,http://194.147.100.152/jsy/p3.php?id=NkWLz5yXG-IloqsjTcsD1A&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+Erox HD,http://194.147.100.152/jsy/p3.php?id=WYx9z6acL-eW5wp8IHgzRw&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+KinoXXX,http://194.147.100.152/jsy/p3.php?id=Xu7vRSSnR9BtleHaZNBKsQ&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+O-la-la,http://194.147.100.152/jsy/p3.php?id=iz2izamcSyOkBvZG5D_56Q&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+Babes TV,http://194.147.100.152/jsy/p3.php?id=FzyuhU0r7lvMcNo2NLYq0g&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+FAP TV 2,http://194.147.100.152/jsy/p3.php?id=Zj0NXsS6dIsk1osFx4o5sQ&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+FAP TV 3,http://194.147.100.152/jsy/p3.php?id=8fAYQ6b4pR5_p__5a4VqTw&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+FAP TV 4,http://194.147.100.152/jsy/p3.php?id=SEqHx5dhA4c38oYDOO62Kg&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+Red Lips,http://194.147.100.152/jsy/p3.php?id=YCdLervSz-dppZCXXDIsSA&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+Gay-porno,http://194.147.100.152/jsy/p3.php?id=05SNeN-sZdpYI0PyeAy8lQ&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+EXXXotica,http://194.147.100.152/jsy/p3.php?id=ZG9ZxdWnf2X1CRsgoRnP5w&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+Extasy HD,http://194.147.100.152/jsy/p3.php?id=4YdifRJzmDbk3ubc2RMiZQ&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+Vivid Red,http://194.147.100.152/jsy/p3.php?id=jZPu-vaO_w-WMfAkqqYc8g&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+Dorcel TV,http://194.147.100.152/jsy/p3.php?id=hL4IWYEN907bwwAeSOM5Nw&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+Playboy TV,http://194.147.100.152/jsy/p3.php?id=fUYj6eeHJe1N8OXN7D9hvw&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+Private TV,http://194.147.100.152/jsy/p3.php?id=7tPfGf6GlcOStMCZM558AA&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+Hustler HD,http://194.147.100.152/jsy/p3.php?id=65JCrulULzlz2aWlnn2TAg&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+FAP TV BBW,http://194.147.100.152/jsy/p3.php?id=aVUn_YXts1-NPWSwf1U7ew&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+FAP TV Anal,http://194.147.100.152/jsy/p3.php?id=A50b7VdlVAR6WAUJQIKizA&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+Redlight HD,http://194.147.100.152/jsy/p3.php?id=7yTap_siEfw050PKeTP4mg&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+Blue Hustler,http://194.147.100.152/jsy/p3.php?id=k8pOANRXQLUW9A0qPDpdhg&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+FAP TV Teens,http://194.147.100.152/jsy/p3.php?id=7jJhk0zuoZbcGGdTI-IVUA&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+Russkaia Noch,http://194.147.100.152/jsy/p3.php?id=txKCGfSLWDk7-PssjRjEeQ&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+FAP TV Parody,http://194.147.100.152/jsy/p3.php?id=5urnerA-0XubhIuVus7kQA&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+FAP TV Lesbian,http://194.147.100.152/jsy/p3.php?id=uI6a15ttKnuBKtJLNUhKYw&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+Penthouse Gold,http://194.147.100.152/jsy/p3.php?id=PcN-F1yGOxR5tObqpim-4w&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+Barely Legal TV,http://194.147.100.152/jsy/p3.php?id=t7Go4eoSh-VntqObSthZrw&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+French Lover TV,http://194.147.100.152/jsy/p3.php?id=oPLSuzCenv446gwsTtvN6Q&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+FAP TV Compilation,http://194.147.100.152/jsy/p3.php?id=QCy1H0p0LKEhAAMuyKpRvA&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+Brazzers TV Europe,http://194.147.100.152/jsy/p3.php?id=Q64n72RQNrBv1ZU2mFLR7w&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+Penthouse Quickies,http://194.147.100.152/jsy/p3.php?id=3WtkG1OZYnG0ReggAUzOSw&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+HOT,http://194.147.100.152/jsy/p3.php?id=DyZOM51IkL-Xr2uAIb8n2Q&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+HAPPY,http://194.147.100.152/jsy/p3.php?id=i89LlIYsIFkZDn4nDayqZw&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+Hiplay,http://194.147.100.152/jsy/p3.php?id=vxgYchzpP-yoqoh4bYUdew&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+松視1台,http://194.147.100.152/jsy/p3.php?id=IzR52QRYkoUVOExtaa8KoQ&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+松視2台,http://194.147.100.152/jsy/p3.php?id=sJpar3YzhVGxJalMQFv8qw&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+松視3台,http://194.147.100.152/jsy/p3.php?id=dcYlOHHT5qWdqjFVecDWMg&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+松視4台,http://194.147.100.152/jsy/p3.php?id=6H7QmZfdwUhXI7AvKyOQ8w&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+彩虹E台,http://194.147.100.152/jsy/p3.php?id=f6Lnwc32qfFmCq5_-cvm3A&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+彩虹電影,http://194.147.100.152/jsy/p3.php?id=P-nD0kzPpguYKxxO7797Vg&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+樂活頻道,http://194.147.100.152/jsy/p3.php?id=AdmdKJR2cX4QzLSeyjOwEQ&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+香蕉台HD,http://194.147.100.152/jsy/p3.php?id=8Pr81iQetvuPhkQJpCx0SQ&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+驚豔台HD,http://194.147.100.152/jsy/p3.php?id=kIGuzOspuD6CCiGWZaYFjg&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+彩虹K頻道,http://194.147.100.152/jsy/p3.php?id=C238w532yoL_QoDPwB8w3w&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+潘朵啦玩美台,http://194.147.100.152/jsy/p3.php?id=7H8_SDosV8jie2Uoa5ooqA&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+潘朵啦粉紅台,http://194.147.100.152/jsy/p3.php?id=jLVKN188UYYg4eUQtdHZFg&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
+極限电影台,http://194.147.100.152/jsy/p3.php?id=VENERWww5kZhFaGcMvsQ1g&uid=l1.t_gqLiijO9lw-gvyF1hnMyYYL4Fkk7w7VGFAUmhPJM_IynL9Z_w
 1色降2之血玫瑰,https://vip1.lz-cdn1.com/20220331/733_58b741b7/index.m3u8
 2新七擒七纵七色狼,https://jkunnzyx.com/20250426/uToXhon9/index.m3u8
 3倩女幽魂,https://jkunnzyx.com/20250423/nU0wWqCw/2000kb/hls/index.m3u8
