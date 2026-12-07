@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<ttplayer>
+	<Player 
+		PlayerWnd="295,141,565,309" 
+		PlayerWnd2="100,0,200,20" 
+		LyricWnd="565,141,835,309" 
+		LyricWnd2="0,0,0,0" 
+		EqualizerWnd="565,309,835,477" 
+		PlayListWnd="295,309,565,477" 
+		BrowserWnd="540,0,1014,486" 
+		LyricVisible="1" 
+		EqualizerVisible="1" 
+		PlayListVisible="1" 
+		BrowserVisible="1"
+	/>
+	<Visual 
+		SpectrumTopColor="#ff0080" 
+		SpectrumBtmColor="#0080ff" 
+		SpectrumMidColor="#ffff00" 
+		SpectrumPeakColor="#ffffff" 
+		SpectrumWide="0" 
+		BlurSpeed="3" 
+		Blur="1" 
+		TextColor="#ffffff" 
+		Font="-11,0,0,0,400,0,0,0,134,3,2,4,49,Tahoma" 
+		BlurScopeColor="#00ffff"
+	/>
+	<Lyric 
+		Font="-11,0,0,0,400,0,0,0,134,3,2,4,49,Tahoma" 
+		TextColor="#0080c0" 
+		HilightColor="#00ff00" 
+		BkgndColor="#000000"
+	/>
+	<PlayList 
+		Font="-11,0,0,0,400,0,0,0,1,0,0,4,0,Tahoma" 
+		Color_Text="#0080ff" 
+		Color_Hilight="#00ff00" 
+		Color_Bkgnd="#000000" 
+		Color_Number="#008000" 
+		Color_Duration="#c08020" 
+		Color_Select="#3269c8" 
+		Color_Bkgnd2="#202020"
+	/>
+</ttplayer>
